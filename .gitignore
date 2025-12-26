@@ -1,0 +1,8 @@
+# Ignore large files
+data/Expresso_churn_dataset.csv
+models/churn_model.pkl
+
+# Python / system
+.venv/
+__pycache__/
+.DS_Store
